@@ -1,0 +1,3 @@
+MODULE out2
+SUBMODULE fausingha
+INSTANCE UUT

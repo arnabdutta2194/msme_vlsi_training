@@ -1,0 +1,3 @@
+MODULE Decade6out
+SUBMODULE decade6
+INSTANCE UUT

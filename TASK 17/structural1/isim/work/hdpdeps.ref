@@ -1,0 +1,96 @@
+V3 56
+FL "F:/RONNIE/TASK 17/structural1/ha_gate.vhd" 2017/07/26.12:41:21 I.31
+EN work/ha_gate 1501054158         FL "F:/RONNIE/TASK 17/structural1/ha_gate.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/ha_gate/dataflow 1501054159 FL "F:/RONNIE/TASK 17/structural1/ha_gate.vhd" \
+      EN work/ha_gate 1501054158
+FL "F:/RONNIE/TASK 17/structural1/or_gate.vhd" 2017/07/26.12:20:03 I.31
+EN work/or_gate 1501051954         FL "F:/RONNIE/TASK 17/structural1/or_gate.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/or_gate/Dataflow 1501051955 FL "F:/RONNIE/TASK 17/structural1/or_gate.vhd" \
+      EN work/or_gate 1501051954
+FL "F:/RONNIE/TASK 17/structural1/fausingha.vhd" 2017/07/26.12:17:26 I.31
+EN work/fausingha 1501051956       FL "F:/RONNIE/TASK 17/structural1/fausingha.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/fausingha/structural 1501051957 FL "F:/RONNIE/TASK 17/structural1/fausingha.vhd" \
+      EN work/fausingha 1501051956 CP ha_gt CP or_gate
+FL "F:/RONNIE/TASK 17/structural1/xorusingnand.vhd" 2017/07/26.12:06:31 I.31
+EN work/xorusingnand 1501051019    FL "F:/RONNIE/TASK 17/structural1/xorusingnand.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/xorusingnand/Structural 1501051020 FL "F:/RONNIE/TASK 17/structural1/xorusingnand.vhd" \
+      EN work/xorusingnand 1501051019 CP nand_gate
+FL "F:/RONNIE/TASK 17/structural1/nand_gate.vhd" 2017/07/26.12:05:17 I.31
+EN work/nand_gate 1501050935       FL "F:/RONNIE/TASK 17/structural1/nand_gate.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/nand_gate/dataflow 1501050936 FL "F:/RONNIE/TASK 17/structural1/nand_gate.vhd" \
+      EN work/nand_gate 1501050935
+FL "F:/RONNIE/TASK 17/structural1/op.vhw" 2017/07/26.12:06:54 I.31
+EN work/op 1501051021              FL "F:/RONNIE/TASK 17/structural1/op.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/op/testbench_arch 1501051022 FL "F:/RONNIE/TASK 17/structural1/op.vhw" EN work/op 1501051021 \
+      CP xorusingnand   PB ieee/STD_LOGIC_TEXTIO 1147840859
+FL "F:/RONNIE/TASK 17/structural1/ALU.vhd" 2017/07/26.12:56:33 I.31
+EN work/ALU 1501054168             FL "F:/RONNIE/TASK 17/structural1/ALU.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/ALU/Structural 1501054169  FL "F:/RONNIE/TASK 17/structural1/ALU.vhd" EN work/ALU 1501054168 \
+      CP ha_gate        CP hs_gate        CP and_gate1      CP comp_gate \
+      CP mux_gate
+FL "F:/RONNIE/TASK 17/structural1/comp_gate.vhd" 2017/07/26.12:45:07 I.31
+EN work/comp_gate 1501054164       FL "F:/RONNIE/TASK 17/structural1/comp_gate.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/comp_gate/dataflow 1501054165 FL "F:/RONNIE/TASK 17/structural1/comp_gate.vhd" \
+      EN work/comp_gate 1501054164
+FL "F:/RONNIE/TASK 17/structural1/hs_gate.vhd" 2017/07/26.12:46:05 I.31
+EN work/hs_gate 1501054160         FL "F:/RONNIE/TASK 17/structural1/hs_gate.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/hs_gate/dataflow 1501054161 FL "F:/RONNIE/TASK 17/structural1/hs_gate.vhd" \
+      EN work/hs_gate 1501054160
+FL "F:/RONNIE/TASK 17/structural1/ALUOUT.vhw" 2017/07/26.12:59:08 I.31
+EN work/ALUOUT 1501054170          FL "F:/RONNIE/TASK 17/structural1/ALUOUT.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/ALUOUT/testbench_arch 1501054171 FL "F:/RONNIE/TASK 17/structural1/ALUOUT.vhw" \
+      EN work/ALUOUT 1501054170 CP ALU     PB ieee/STD_LOGIC_TEXTIO 1147840859
+FL "F:/RONNIE/TASK 17/structural1/mux_gate.vhd" 2017/07/26.12:51:20 I.31
+EN work/mux_gate 1501054166        FL "F:/RONNIE/TASK 17/structural1/mux_gate.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/mux_gate/Dataflow 1501054167 FL "F:/RONNIE/TASK 17/structural1/mux_gate.vhd" \
+      EN work/mux_gate 1501054166
+FL "F:/RONNIE/TASK 17/structural1/ha_gt.vhd" 2017/07/26.12:19:01 I.31
+EN work/ha_gt 1501051952           FL "F:/RONNIE/TASK 17/structural1/ha_gt.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/ha_gt/dataflow 1501051953  FL "F:/RONNIE/TASK 17/structural1/ha_gt.vhd" \
+      EN work/ha_gt 1501051952
+FL "F:/RONNIE/TASK 17/structural1/output1.vhw" 2017/07/26.12:04:30 I.31
+EN work/output1 1501050939         FL "F:/RONNIE/TASK 17/structural1/output1.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/output1/testbench_arch 1501050940 FL "F:/RONNIE/TASK 17/structural1/output1.vhw" \
+      EN work/output1 1501050939 CP xorusingnand PB ieee/STD_LOGIC_TEXTIO 1147840859
+FL "F:/RONNIE/TASK 17/structural1/out2.vhw" 2017/07/26.12:22:24 I.31
+EN work/out2 1501051958            FL "F:/RONNIE/TASK 17/structural1/out2.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/out2/testbench_arch 1501051959 FL "F:/RONNIE/TASK 17/structural1/out2.vhw" \
+      EN work/out2 1501051958 CP fausingha PB ieee/STD_LOGIC_TEXTIO 1147840859
+FL "F:/RONNIE/TASK 17/structural1/and_gate1.vhd" 2017/07/26.12:45:45 I.31
+EN work/and_gate1 1501054162       FL "F:/RONNIE/TASK 17/structural1/and_gate1.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/and_gate1/dataflow 1501054163 FL "F:/RONNIE/TASK 17/structural1/and_gate1.vhd" \
+      EN work/and_gate1 1501054162

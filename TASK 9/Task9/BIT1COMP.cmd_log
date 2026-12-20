@@ -1,0 +1,7 @@
+xst -ise "F:/RONNIE/TASK 9/Task9/Task9.ise" -intstyle ise -ifn BIT1COMP.xst -ofn BIT1COMP.syr
+ngdbuild -ise "F:/RONNIE/TASK 9/Task9/Task9.ise" -intstyle ise -dd _ngo -i -p acr2 "BIT1COMP.ngc" BIT1COMP.ngd
+cpldfit -ise "F:/RONNIE/TASK 9/Task9/Task9.ise" -intstyle ise -p xa2c*-*-* -ofmt vhdl -optimize density -htmlrpt -loc on -slew fast -init low -inputs 32 -inreg on -blkfanin 38 -pterms 28 -unused keeper -terminate keeper -iostd LVCMOS18 BIT1COMP.ngd
+XSLTProcess -ise "F:/RONNIE/TASK 9/Task9/Task9.ise" BIT1COMP_build.xml
+tsim -ise "F:/RONNIE/TASK 9/Task9/Task9.ise" -intstyle ise BIT1COMP BIT1COMP.nga
+taengine -ise "F:/RONNIE/TASK 9/Task9/Task9.ise" -intstyle ise -f BIT1COMP -w --format html1 -l F:/RONNIE/TASK 9/Task9/BIT1COMP_html/tim/timing_report.htm
+hprep6 -ise "F:/RONNIE/TASK 9/Task9/Task9.ise" -s IEEE1149 -i BIT1COMP

@@ -1,0 +1,353 @@
+Classic Timing Analyzer report for case
+Fri Jul 28 12:25:52 2017
+Quartus II Version 7.1 Build 156 04/30/2007 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. Clock Settings Summary
+  5. tsu
+  6. tco
+  7. th
+  8. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2007 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                             ;
++------------------------------+-------+---------------+-------------+------------+------------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time ; From       ; To         ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+-------------+------------+------------+------------+----------+--------------+
+; Worst-case tsu               ; N/A   ; None          ; 1.552 ns    ; i[2]       ; o[2]$latch ; --         ; i[3]     ; 0            ;
+; Worst-case tco               ; N/A   ; None          ; 9.880 ns    ; o[6]$latch ; o[6]       ; i[1]       ; --       ; 0            ;
+; Worst-case th                ; N/A   ; None          ; 0.025 ns    ; i[0]       ; o[0]$latch ; --         ; i[1]     ; 0            ;
+; Total number of failed paths ;       ;               ;             ;            ;            ;            ;          ; 0            ;
++------------------------------+-------+---------------+-------------+------------+------------+------------+----------+--------------+
+
+
++------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                             ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                ; Setting            ; From ; To ; Entity Name ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                           ; EP2S15F484C3       ;      ;    ;             ;
+; Timing Models                                         ; Final              ;      ;    ;             ;
+; Default hold multicycle                               ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains             ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                        ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                      ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                 ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements               ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                      ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                  ; Off                ;      ;    ;             ;
+; Number of source nodes to report per destination node ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                 ; 10                 ;      ;    ;             ;
+; Number of paths to report                             ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                          ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                            ; Off                ;      ;    ;             ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Settings Summary                                                                                                                                                             ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; Clock Node Name ; Clock Setting Name ; Type     ; Fmax Requirement ; Early Latency ; Late Latency ; Based on ; Multiply Base Fmax by ; Divide Base Fmax by ; Offset ; Phase offset ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; i[3]            ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; i[1]            ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; i[2]            ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+
+
++------------------------------------------------------------------+
+; tsu                                                              ;
++-------+--------------+------------+------+------------+----------+
+; Slack ; Required tsu ; Actual tsu ; From ; To         ; To Clock ;
++-------+--------------+------------+------+------------+----------+
+; N/A   ; None         ; 1.552 ns   ; i[2] ; o[2]$latch ; i[3]     ;
+; N/A   ; None         ; 1.437 ns   ; i[2] ; o[3]$latch ; i[3]     ;
+; N/A   ; None         ; 1.426 ns   ; i[1] ; o[2]$latch ; i[3]     ;
+; N/A   ; None         ; 1.418 ns   ; i[2] ; o[4]$latch ; i[3]     ;
+; N/A   ; None         ; 1.372 ns   ; i[2] ; o[2]$latch ; i[2]     ;
+; N/A   ; None         ; 1.324 ns   ; i[2] ; o[2]$latch ; i[1]     ;
+; N/A   ; None         ; 1.312 ns   ; i[1] ; o[3]$latch ; i[3]     ;
+; N/A   ; None         ; 1.293 ns   ; i[1] ; o[6]$latch ; i[3]     ;
+; N/A   ; None         ; 1.292 ns   ; i[1] ; o[4]$latch ; i[3]     ;
+; N/A   ; None         ; 1.288 ns   ; i[2] ; o[6]$latch ; i[3]     ;
+; N/A   ; None         ; 1.257 ns   ; i[2] ; o[3]$latch ; i[2]     ;
+; N/A   ; None         ; 1.246 ns   ; i[1] ; o[2]$latch ; i[2]     ;
+; N/A   ; None         ; 1.238 ns   ; i[2] ; o[4]$latch ; i[2]     ;
+; N/A   ; None         ; 1.226 ns   ; i[2] ; o[1]$latch ; i[3]     ;
+; N/A   ; None         ; 1.218 ns   ; i[2] ; o[0]$latch ; i[3]     ;
+; N/A   ; None         ; 1.209 ns   ; i[2] ; o[3]$latch ; i[1]     ;
+; N/A   ; None         ; 1.198 ns   ; i[1] ; o[2]$latch ; i[1]     ;
+; N/A   ; None         ; 1.190 ns   ; i[2] ; o[4]$latch ; i[1]     ;
+; N/A   ; None         ; 1.132 ns   ; i[1] ; o[3]$latch ; i[2]     ;
+; N/A   ; None         ; 1.118 ns   ; i[1] ; o[5]$latch ; i[3]     ;
+; N/A   ; None         ; 1.113 ns   ; i[1] ; o[6]$latch ; i[2]     ;
+; N/A   ; None         ; 1.112 ns   ; i[1] ; o[4]$latch ; i[2]     ;
+; N/A   ; None         ; 1.108 ns   ; i[2] ; o[6]$latch ; i[2]     ;
+; N/A   ; None         ; 1.101 ns   ; i[1] ; o[1]$latch ; i[3]     ;
+; N/A   ; None         ; 1.096 ns   ; i[2] ; o[5]$latch ; i[3]     ;
+; N/A   ; None         ; 1.084 ns   ; i[1] ; o[3]$latch ; i[1]     ;
+; N/A   ; None         ; 1.075 ns   ; i[0] ; o[5]$latch ; i[3]     ;
+; N/A   ; None         ; 1.065 ns   ; i[1] ; o[6]$latch ; i[1]     ;
+; N/A   ; None         ; 1.064 ns   ; i[1] ; o[4]$latch ; i[1]     ;
+; N/A   ; None         ; 1.060 ns   ; i[2] ; o[6]$latch ; i[1]     ;
+; N/A   ; None         ; 1.046 ns   ; i[2] ; o[1]$latch ; i[2]     ;
+; N/A   ; None         ; 1.038 ns   ; i[2] ; o[0]$latch ; i[2]     ;
+; N/A   ; None         ; 0.998 ns   ; i[2] ; o[1]$latch ; i[1]     ;
+; N/A   ; None         ; 0.996 ns   ; i[0] ; o[2]$latch ; i[3]     ;
+; N/A   ; None         ; 0.990 ns   ; i[2] ; o[0]$latch ; i[1]     ;
+; N/A   ; None         ; 0.972 ns   ; i[3] ; o[3]$latch ; i[3]     ;
+; N/A   ; None         ; 0.942 ns   ; i[3] ; o[6]$latch ; i[3]     ;
+; N/A   ; None         ; 0.938 ns   ; i[1] ; o[5]$latch ; i[2]     ;
+; N/A   ; None         ; 0.921 ns   ; i[1] ; o[1]$latch ; i[2]     ;
+; N/A   ; None         ; 0.916 ns   ; i[2] ; o[5]$latch ; i[2]     ;
+; N/A   ; None         ; 0.897 ns   ; i[0] ; o[4]$latch ; i[3]     ;
+; N/A   ; None         ; 0.896 ns   ; i[1] ; o[0]$latch ; i[3]     ;
+; N/A   ; None         ; 0.895 ns   ; i[0] ; o[5]$latch ; i[2]     ;
+; N/A   ; None         ; 0.890 ns   ; i[1] ; o[5]$latch ; i[1]     ;
+; N/A   ; None         ; 0.881 ns   ; i[0] ; o[3]$latch ; i[3]     ;
+; N/A   ; None         ; 0.873 ns   ; i[1] ; o[1]$latch ; i[1]     ;
+; N/A   ; None         ; 0.868 ns   ; i[2] ; o[5]$latch ; i[1]     ;
+; N/A   ; None         ; 0.863 ns   ; i[0] ; o[6]$latch ; i[3]     ;
+; N/A   ; None         ; 0.847 ns   ; i[0] ; o[5]$latch ; i[1]     ;
+; N/A   ; None         ; 0.816 ns   ; i[0] ; o[2]$latch ; i[2]     ;
+; N/A   ; None         ; 0.792 ns   ; i[3] ; o[3]$latch ; i[2]     ;
+; N/A   ; None         ; 0.768 ns   ; i[0] ; o[2]$latch ; i[1]     ;
+; N/A   ; None         ; 0.762 ns   ; i[3] ; o[1]$latch ; i[3]     ;
+; N/A   ; None         ; 0.762 ns   ; i[3] ; o[6]$latch ; i[2]     ;
+; N/A   ; None         ; 0.756 ns   ; i[3] ; o[0]$latch ; i[3]     ;
+; N/A   ; None         ; 0.744 ns   ; i[3] ; o[3]$latch ; i[1]     ;
+; N/A   ; None         ; 0.717 ns   ; i[0] ; o[4]$latch ; i[2]     ;
+; N/A   ; None         ; 0.716 ns   ; i[1] ; o[0]$latch ; i[2]     ;
+; N/A   ; None         ; 0.714 ns   ; i[3] ; o[6]$latch ; i[1]     ;
+; N/A   ; None         ; 0.705 ns   ; i[0] ; o[1]$latch ; i[3]     ;
+; N/A   ; None         ; 0.701 ns   ; i[0] ; o[3]$latch ; i[2]     ;
+; N/A   ; None         ; 0.696 ns   ; i[0] ; o[0]$latch ; i[3]     ;
+; N/A   ; None         ; 0.683 ns   ; i[0] ; o[6]$latch ; i[2]     ;
+; N/A   ; None         ; 0.669 ns   ; i[0] ; o[4]$latch ; i[1]     ;
+; N/A   ; None         ; 0.668 ns   ; i[1] ; o[0]$latch ; i[1]     ;
+; N/A   ; None         ; 0.653 ns   ; i[0] ; o[3]$latch ; i[1]     ;
+; N/A   ; None         ; 0.635 ns   ; i[0] ; o[6]$latch ; i[1]     ;
+; N/A   ; None         ; 0.582 ns   ; i[3] ; o[1]$latch ; i[2]     ;
+; N/A   ; None         ; 0.576 ns   ; i[3] ; o[0]$latch ; i[2]     ;
+; N/A   ; None         ; 0.534 ns   ; i[3] ; o[1]$latch ; i[1]     ;
+; N/A   ; None         ; 0.528 ns   ; i[3] ; o[0]$latch ; i[1]     ;
+; N/A   ; None         ; 0.525 ns   ; i[0] ; o[1]$latch ; i[2]     ;
+; N/A   ; None         ; 0.516 ns   ; i[0] ; o[0]$latch ; i[2]     ;
+; N/A   ; None         ; 0.477 ns   ; i[0] ; o[1]$latch ; i[1]     ;
+; N/A   ; None         ; 0.468 ns   ; i[0] ; o[0]$latch ; i[1]     ;
++-------+--------------+------------+------+------------+----------+
+
+
++--------------------------------------------------------------------+
+; tco                                                                ;
++-------+--------------+------------+------------+------+------------+
+; Slack ; Required tco ; Actual tco ; From       ; To   ; From Clock ;
++-------+--------------+------------+------------+------+------------+
+; N/A   ; None         ; 9.880 ns   ; o[6]$latch ; o[6] ; i[1]       ;
+; N/A   ; None         ; 9.832 ns   ; o[6]$latch ; o[6] ; i[2]       ;
+; N/A   ; None         ; 9.652 ns   ; o[6]$latch ; o[6] ; i[3]       ;
+; N/A   ; None         ; 9.585 ns   ; o[4]$latch ; o[4] ; i[1]       ;
+; N/A   ; None         ; 9.537 ns   ; o[4]$latch ; o[4] ; i[2]       ;
+; N/A   ; None         ; 9.513 ns   ; o[2]$latch ; o[2] ; i[1]       ;
+; N/A   ; None         ; 9.501 ns   ; o[0]$latch ; o[0] ; i[1]       ;
+; N/A   ; None         ; 9.465 ns   ; o[2]$latch ; o[2] ; i[2]       ;
+; N/A   ; None         ; 9.453 ns   ; o[0]$latch ; o[0] ; i[2]       ;
+; N/A   ; None         ; 9.357 ns   ; o[4]$latch ; o[4] ; i[3]       ;
+; N/A   ; None         ; 9.285 ns   ; o[2]$latch ; o[2] ; i[3]       ;
+; N/A   ; None         ; 9.273 ns   ; o[0]$latch ; o[0] ; i[3]       ;
+; N/A   ; None         ; 9.210 ns   ; o[3]$latch ; o[3] ; i[1]       ;
+; N/A   ; None         ; 9.162 ns   ; o[3]$latch ; o[3] ; i[2]       ;
+; N/A   ; None         ; 8.982 ns   ; o[3]$latch ; o[3] ; i[3]       ;
+; N/A   ; None         ; 8.929 ns   ; o[1]$latch ; o[1] ; i[1]       ;
+; N/A   ; None         ; 8.881 ns   ; o[1]$latch ; o[1] ; i[2]       ;
+; N/A   ; None         ; 8.707 ns   ; o[5]$latch ; o[5] ; i[1]       ;
+; N/A   ; None         ; 8.701 ns   ; o[1]$latch ; o[1] ; i[3]       ;
+; N/A   ; None         ; 8.659 ns   ; o[5]$latch ; o[5] ; i[2]       ;
+; N/A   ; None         ; 8.479 ns   ; o[5]$latch ; o[5] ; i[3]       ;
++-------+--------------+------------+------------+------+------------+
+
+
++------------------------------------------------------------------------+
+; th                                                                     ;
++---------------+-------------+-----------+------+------------+----------+
+; Minimum Slack ; Required th ; Actual th ; From ; To         ; To Clock ;
++---------------+-------------+-----------+------+------------+----------+
+; N/A           ; None        ; 0.025 ns  ; i[0] ; o[0]$latch ; i[1]     ;
+; N/A           ; None        ; 0.022 ns  ; i[0] ; o[6]$latch ; i[1]     ;
+; N/A           ; None        ; 0.016 ns  ; i[0] ; o[1]$latch ; i[1]     ;
+; N/A           ; None        ; -0.023 ns ; i[0] ; o[0]$latch ; i[2]     ;
+; N/A           ; None        ; -0.026 ns ; i[0] ; o[6]$latch ; i[2]     ;
+; N/A           ; None        ; -0.032 ns ; i[0] ; o[1]$latch ; i[2]     ;
+; N/A           ; None        ; -0.035 ns ; i[3] ; o[0]$latch ; i[1]     ;
+; N/A           ; None        ; -0.041 ns ; i[3] ; o[1]$latch ; i[1]     ;
+; N/A           ; None        ; -0.057 ns ; i[3] ; o[6]$latch ; i[1]     ;
+; N/A           ; None        ; -0.083 ns ; i[3] ; o[0]$latch ; i[2]     ;
+; N/A           ; None        ; -0.089 ns ; i[3] ; o[1]$latch ; i[2]     ;
+; N/A           ; None        ; -0.105 ns ; i[3] ; o[6]$latch ; i[2]     ;
+; N/A           ; None        ; -0.175 ns ; i[1] ; o[0]$latch ; i[1]     ;
+; N/A           ; None        ; -0.178 ns ; i[0] ; o[4]$latch ; i[1]     ;
+; N/A           ; None        ; -0.185 ns ; i[0] ; o[2]$latch ; i[1]     ;
+; N/A           ; None        ; -0.203 ns ; i[0] ; o[0]$latch ; i[3]     ;
+; N/A           ; None        ; -0.206 ns ; i[0] ; o[6]$latch ; i[3]     ;
+; N/A           ; None        ; -0.212 ns ; i[0] ; o[1]$latch ; i[3]     ;
+; N/A           ; None        ; -0.223 ns ; i[1] ; o[0]$latch ; i[2]     ;
+; N/A           ; None        ; -0.226 ns ; i[0] ; o[4]$latch ; i[2]     ;
+; N/A           ; None        ; -0.233 ns ; i[0] ; o[2]$latch ; i[2]     ;
+; N/A           ; None        ; -0.233 ns ; i[0] ; o[3]$latch ; i[1]     ;
+; N/A           ; None        ; -0.263 ns ; i[3] ; o[0]$latch ; i[3]     ;
+; N/A           ; None        ; -0.269 ns ; i[3] ; o[1]$latch ; i[3]     ;
+; N/A           ; None        ; -0.281 ns ; i[0] ; o[3]$latch ; i[2]     ;
+; N/A           ; None        ; -0.285 ns ; i[3] ; o[6]$latch ; i[3]     ;
+; N/A           ; None        ; -0.324 ns ; i[3] ; o[3]$latch ; i[1]     ;
+; N/A           ; None        ; -0.365 ns ; i[0] ; o[5]$latch ; i[1]     ;
+; N/A           ; None        ; -0.372 ns ; i[3] ; o[3]$latch ; i[2]     ;
+; N/A           ; None        ; -0.380 ns ; i[1] ; o[1]$latch ; i[1]     ;
+; N/A           ; None        ; -0.386 ns ; i[2] ; o[5]$latch ; i[1]     ;
+; N/A           ; None        ; -0.403 ns ; i[2] ; o[6]$latch ; i[1]     ;
+; N/A           ; None        ; -0.403 ns ; i[1] ; o[0]$latch ; i[3]     ;
+; N/A           ; None        ; -0.406 ns ; i[0] ; o[4]$latch ; i[3]     ;
+; N/A           ; None        ; -0.408 ns ; i[1] ; o[5]$latch ; i[1]     ;
+; N/A           ; None        ; -0.408 ns ; i[1] ; o[6]$latch ; i[1]     ;
+; N/A           ; None        ; -0.413 ns ; i[0] ; o[2]$latch ; i[3]     ;
+; N/A           ; None        ; -0.413 ns ; i[0] ; o[5]$latch ; i[2]     ;
+; N/A           ; None        ; -0.428 ns ; i[1] ; o[1]$latch ; i[2]     ;
+; N/A           ; None        ; -0.434 ns ; i[2] ; o[5]$latch ; i[2]     ;
+; N/A           ; None        ; -0.451 ns ; i[2] ; o[6]$latch ; i[2]     ;
+; N/A           ; None        ; -0.456 ns ; i[1] ; o[5]$latch ; i[2]     ;
+; N/A           ; None        ; -0.456 ns ; i[1] ; o[6]$latch ; i[2]     ;
+; N/A           ; None        ; -0.461 ns ; i[0] ; o[3]$latch ; i[3]     ;
+; N/A           ; None        ; -0.497 ns ; i[2] ; o[0]$latch ; i[1]     ;
+; N/A           ; None        ; -0.505 ns ; i[2] ; o[1]$latch ; i[1]     ;
+; N/A           ; None        ; -0.545 ns ; i[2] ; o[0]$latch ; i[2]     ;
+; N/A           ; None        ; -0.552 ns ; i[3] ; o[3]$latch ; i[3]     ;
+; N/A           ; None        ; -0.553 ns ; i[2] ; o[1]$latch ; i[2]     ;
+; N/A           ; None        ; -0.573 ns ; i[1] ; o[4]$latch ; i[1]     ;
+; N/A           ; None        ; -0.593 ns ; i[0] ; o[5]$latch ; i[3]     ;
+; N/A           ; None        ; -0.608 ns ; i[1] ; o[1]$latch ; i[3]     ;
+; N/A           ; None        ; -0.614 ns ; i[2] ; o[5]$latch ; i[3]     ;
+; N/A           ; None        ; -0.615 ns ; i[1] ; o[2]$latch ; i[1]     ;
+; N/A           ; None        ; -0.621 ns ; i[1] ; o[4]$latch ; i[2]     ;
+; N/A           ; None        ; -0.631 ns ; i[2] ; o[6]$latch ; i[3]     ;
+; N/A           ; None        ; -0.636 ns ; i[1] ; o[5]$latch ; i[3]     ;
+; N/A           ; None        ; -0.636 ns ; i[1] ; o[6]$latch ; i[3]     ;
+; N/A           ; None        ; -0.663 ns ; i[1] ; o[2]$latch ; i[2]     ;
+; N/A           ; None        ; -0.664 ns ; i[1] ; o[3]$latch ; i[1]     ;
+; N/A           ; None        ; -0.699 ns ; i[2] ; o[4]$latch ; i[1]     ;
+; N/A           ; None        ; -0.712 ns ; i[1] ; o[3]$latch ; i[2]     ;
+; N/A           ; None        ; -0.725 ns ; i[2] ; o[0]$latch ; i[3]     ;
+; N/A           ; None        ; -0.733 ns ; i[2] ; o[1]$latch ; i[3]     ;
+; N/A           ; None        ; -0.741 ns ; i[2] ; o[2]$latch ; i[1]     ;
+; N/A           ; None        ; -0.747 ns ; i[2] ; o[4]$latch ; i[2]     ;
+; N/A           ; None        ; -0.789 ns ; i[2] ; o[2]$latch ; i[2]     ;
+; N/A           ; None        ; -0.789 ns ; i[2] ; o[3]$latch ; i[1]     ;
+; N/A           ; None        ; -0.801 ns ; i[1] ; o[4]$latch ; i[3]     ;
+; N/A           ; None        ; -0.837 ns ; i[2] ; o[3]$latch ; i[2]     ;
+; N/A           ; None        ; -0.843 ns ; i[1] ; o[2]$latch ; i[3]     ;
+; N/A           ; None        ; -0.892 ns ; i[1] ; o[3]$latch ; i[3]     ;
+; N/A           ; None        ; -0.927 ns ; i[2] ; o[4]$latch ; i[3]     ;
+; N/A           ; None        ; -0.969 ns ; i[2] ; o[2]$latch ; i[3]     ;
+; N/A           ; None        ; -1.017 ns ; i[2] ; o[3]$latch ; i[3]     ;
++---------------+-------------+-----------+------+------------+----------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 7.1 Build 156 04/30/2007 SJ Web Edition
+    Info: Processing started: Fri Jul 28 12:25:51 2017
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off case -c case --timing_analysis_only
+Warning: Timing Analysis is analyzing one or more combinational loops as latches
+    Warning: Node "o[0]$latch" is a latch
+    Warning: Node "o[1]$latch" is a latch
+    Warning: Node "o[2]$latch" is a latch
+    Warning: Node "o[3]$latch" is a latch
+    Warning: Node "o[4]$latch" is a latch
+    Warning: Node "o[5]$latch" is a latch
+    Warning: Node "o[6]$latch" is a latch
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "i[3]" is a latch enable and/or memory write/read enable. Will not compute fmax for this pin.
+    Info: Assuming node "i[1]" is a latch enable and/or memory write/read enable. Will not compute fmax for this pin.
+    Info: Assuming node "i[2]" is a latch enable and/or memory write/read enable. Will not compute fmax for this pin.
+Warning: Found 1 node(s) in clock paths which may be acting as ripple and/or gated clocks -- node(s) analyzed as buffer(s) resulting in clock skew
+    Info: Detected gated clock "Mux7~14" as buffer
+Info: tsu for register "o[2]$latch" (data pin = "i[2]", clock pin = "i[3]") is 1.552 ns
+    Info: + Longest pin to register delay is 6.268 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.772 ns) = 0.772 ns; Loc. = PIN_A10; Fanout = 8; CLK Node = 'i[2]'
+        Info: 2: + IC(4.519 ns) + CELL(0.346 ns) = 5.637 ns; Loc. = LCCOMB_X29_Y19_N30; Fanout = 1; COMB Node = 'Mux2~14'
+        Info: 3: + IC(0.265 ns) + CELL(0.366 ns) = 6.268 ns; Loc. = LCCOMB_X29_Y19_N24; Fanout = 1; REG Node = 'o[2]$latch'
+        Info: Total cell delay = 1.484 ns ( 23.68 % )
+        Info: Total interconnect delay = 4.784 ns ( 76.32 % )
+    Info: + Micro setup delay of destination is 0.583 ns
+    Info: - Shortest clock path from clock "i[3]" to destination register is 5.299 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.772 ns) = 0.772 ns; Loc. = PIN_B10; Fanout = 5; CLK Node = 'i[3]'
+        Info: 2: + IC(1.330 ns) + CELL(0.053 ns) = 2.155 ns; Loc. = LCCOMB_X29_Y19_N16; Fanout = 1; COMB Node = 'Mux7~14'
+        Info: 3: + IC(1.985 ns) + CELL(0.000 ns) = 4.140 ns; Loc. = CLKCTRL_G10; Fanout = 7; COMB Node = 'Mux7~14clkctrl'
+        Info: 4: + IC(0.934 ns) + CELL(0.225 ns) = 5.299 ns; Loc. = LCCOMB_X29_Y19_N24; Fanout = 1; REG Node = 'o[2]$latch'
+        Info: Total cell delay = 1.050 ns ( 19.82 % )
+        Info: Total interconnect delay = 4.249 ns ( 80.18 % )
+Info: tco from clock "i[1]" to destination pin "o[6]" through register "o[6]$latch" is 9.880 ns
+    Info: + Longest clock path from clock "i[1]" to source register is 5.572 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.762 ns) = 0.762 ns; Loc. = PIN_C10; Fanout = 8; CLK Node = 'i[1]'
+        Info: 2: + IC(1.396 ns) + CELL(0.225 ns) = 2.383 ns; Loc. = LCCOMB_X29_Y19_N16; Fanout = 1; COMB Node = 'Mux7~14'
+        Info: 3: + IC(1.985 ns) + CELL(0.000 ns) = 4.368 ns; Loc. = CLKCTRL_G10; Fanout = 7; COMB Node = 'Mux7~14clkctrl'
+        Info: 4: + IC(0.976 ns) + CELL(0.228 ns) = 5.572 ns; Loc. = LCCOMB_X29_Y19_N2; Fanout = 1; REG Node = 'o[6]$latch'
+        Info: Total cell delay = 1.215 ns ( 21.81 % )
+        Info: Total interconnect delay = 4.357 ns ( 78.19 % )
+    Info: + Micro clock to output delay of source is 0.000 ns
+    Info: + Longest register to pin delay is 4.308 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCCOMB_X29_Y19_N2; Fanout = 1; REG Node = 'o[6]$latch'
+        Info: 2: + IC(2.204 ns) + CELL(2.104 ns) = 4.308 ns; Loc. = PIN_L16; Fanout = 0; PIN Node = 'o[6]'
+        Info: Total cell delay = 2.104 ns ( 48.84 % )
+        Info: Total interconnect delay = 2.204 ns ( 51.16 % )
+Info: th for register "o[0]$latch" (data pin = "i[0]", clock pin = "i[1]") is 0.025 ns
+    Info: + Longest clock path from clock "i[1]" to destination register is 5.569 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.762 ns) = 0.762 ns; Loc. = PIN_C10; Fanout = 8; CLK Node = 'i[1]'
+        Info: 2: + IC(1.396 ns) + CELL(0.225 ns) = 2.383 ns; Loc. = LCCOMB_X29_Y19_N16; Fanout = 1; COMB Node = 'Mux7~14'
+        Info: 3: + IC(1.985 ns) + CELL(0.000 ns) = 4.368 ns; Loc. = CLKCTRL_G10; Fanout = 7; COMB Node = 'Mux7~14clkctrl'
+        Info: 4: + IC(0.973 ns) + CELL(0.228 ns) = 5.569 ns; Loc. = LCCOMB_X29_Y19_N10; Fanout = 1; REG Node = 'o[0]$latch'
+        Info: Total cell delay = 1.215 ns ( 21.82 % )
+        Info: Total interconnect delay = 4.354 ns ( 78.18 % )
+    Info: + Micro hold delay of destination is 0.000 ns
+    Info: - Shortest pin to register delay is 5.544 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.780 ns) = 0.780 ns; Loc. = PIN_L7; Fanout = 7; PIN Node = 'i[0]'
+        Info: 2: + IC(4.102 ns) + CELL(0.228 ns) = 5.110 ns; Loc. = LCCOMB_X29_Y19_N8; Fanout = 1; COMB Node = 'Mux0~9'
+        Info: 3: + IC(0.209 ns) + CELL(0.225 ns) = 5.544 ns; Loc. = LCCOMB_X29_Y19_N10; Fanout = 1; REG Node = 'o[0]$latch'
+        Info: Total cell delay = 1.233 ns ( 22.24 % )
+        Info: Total interconnect delay = 4.311 ns ( 77.76 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 10 warnings
+    Info: Allocated 144 megabytes of memory during processing
+    Info: Processing ended: Fri Jul 28 12:25:52 2017
+    Info: Elapsed time: 00:00:01
+
+

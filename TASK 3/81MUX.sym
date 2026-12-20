@@ -1,0 +1,81 @@
+USER SYMBOL by DSCH 3.1
+DATE 7/11/2017 11:59:18 AM
+SYM  #81MUX
+BB(0,0,40,120)
+TITLE 10 -7  #81MUX
+MODEL 6000
+REC(5,5,30,110)
+PIN(0,90,0.00,0.00)s0
+PIN(0,100,0.00,0.00)s1
+PIN(0,110,0.00,0.00)s2
+PIN(0,10,0.00,0.00)I0
+PIN(0,20,0.00,0.00)I1
+PIN(0,30,0.00,0.00)I2
+PIN(0,40,0.00,0.00)I3
+PIN(0,50,0.00,0.00)I4
+PIN(0,60,0.00,0.00)I5
+PIN(0,70,0.00,0.00)I6
+PIN(0,80,0.00,0.00)I7
+PIN(40,10,2.00,1.00)out1
+LIG(0,90,5,90)
+LIG(0,100,5,100)
+LIG(0,110,5,110)
+LIG(0,10,5,10)
+LIG(0,20,5,20)
+LIG(0,30,5,30)
+LIG(0,40,5,40)
+LIG(0,50,5,50)
+LIG(0,60,5,60)
+LIG(0,70,5,70)
+LIG(0,80,5,80)
+LIG(35,10,40,10)
+LIG(5,5,5,115)
+LIG(5,5,35,5)
+LIG(35,5,35,115)
+LIG(35,115,5,115)
+VLG module 81MUX( s0,s1,s2,I0,I1,I2,I3,I4,
+VLG  I5,I6,I7,out1);
+VLG  input s0,s1,s2,I0,I1,I2,I3,I4;
+VLG  input I5,I6,I7;
+VLG  output out1;
+VLG  wire w5,w6,w7,w9,w10,w11,w12,w13;
+VLG  wire w14,w16,w17,w18,w19,w21,w23,w25;
+VLG  wire w26,w27,w28,w30,w31,w32,w34,w35;
+VLG  wire w36,w38,w39,w40,w41,w42,w43,w44;
+VLG  wire w46;
+VLG  and #(2) and2_1(w7,w5,w6);
+VLG  not #(2) inv_2(w9,s0);
+VLG  not #(2) inv_3(w5,s1);
+VLG  not #(2) inv_4(w6,s2);
+VLG  and #(2) and2_5(w10,w9,I0);
+VLG  and #(2) and2_6(w13,w11,w12);
+VLG  and #(2) and2_7(w14,w5,s2);
+VLG  and #(2) and2_8(w16,I1,w9);
+VLG  and #(2) and2_9(w19,w17,w18);
+VLG  and #(2) and2_10(w18,s1,w6);
+VLG  and #(2) and2_11(w17,I2,w9);
+VLG  and #(2) and2_12(w21,w16,w14);
+VLG  and #(2) and2_13(w12,s1,s2);
+VLG  and #(2) and2_14(w11,I3,w9);
+VLG  and #(2) and2_15(w23,w10,w7);
+VLG  and #(2) and2_16(w25,I4,w6);
+VLG  and #(2) and2_17(w26,w5,s0);
+VLG  and #(2) and2_18(w27,w25,w26);
+VLG  and #(2) and2_19(w28,w5,s0);
+VLG  and #(2) and2_20(w30,I5,s2);
+VLG  and #(2) and2_21(w31,w30,w28);
+VLG  and #(2) and2_22(w32,s1,s0);
+VLG  and #(2) and2_23(w34,I6,w6);
+VLG  and #(2) and2_24(w35,w34,w32);
+VLG  and #(2) and2_25(w36,s1,s0);
+VLG  and #(2) and2_26(w38,I7,s2);
+VLG  and #(2) and2_27(w39,w38,w36);
+VLG  or #(2) or2_28(w40,w35,w39);
+VLG  or #(2) or2_29(w41,w23,w21);
+VLG  or #(2) or2_30(w42,w19,w13);
+VLG  or #(2) or2_31(w43,w27,w31);
+VLG  or #(2) or2_32(w44,w41,w42);
+VLG  or #(2) or2_33(w46,w43,w40);
+VLG  or #(2) or2_34(out1,w44,w46);
+VLG endmodule
+FSYM

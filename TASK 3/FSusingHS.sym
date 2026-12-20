@@ -1,0 +1,38 @@
+DSCH 3.1
+VERSION 7/10/2017 12:43:18 PM
+BB(50,10,75,50)
+SYM  #FSusingHS
+BB(50,10,75,50)
+TITLE 60 3  #FSusingHS
+MODEL 6000
+PROP                                                                                                                                    
+REC(55,15,15,30,r)
+VIS 5
+PIN(50,20,0.000,0.000)A
+PIN(50,30,0.000,0.000)B
+PIN(50,40,0.000,0.000)C
+PIN(75,30,2.000,1.000)BO
+PIN(75,20,2.000,1.000)D
+LIG(50,20,55,20)
+LIG(50,30,55,30)
+LIG(50,40,55,40)
+LIG(70,30,75,30)
+LIG(70,20,75,20)
+LIG(55,15,55,45)
+LIG(55,15,70,15)
+LIG(70,15,70,45)
+LIG(70,45,55,45)
+VLG module FSusingHS( A,B,C,BO,D);
+VLG input A,B,C;
+VLG output BO,D;
+VLG wire w2,w3,w7,w10,w11;
+VLG or #(2) or2_1(BO,w2,w3);
+VLG xor #(2) xor2_1_2(w7,A,B);
+VLG not #(1) inv_2_3(w10,A);
+VLG and #(1) and2_3_4(w3,w10,B);
+VLG xor #(1) xor2_1_5(D,w7,C);
+VLG not #(1) inv_2_6(w11,w7);
+VLG and #(1) and2_3_7(w2,w11,C);
+VLG endmodule
+FSYM
+FFIG F:\RONNIE\TASK 3\FSusingHS.sym

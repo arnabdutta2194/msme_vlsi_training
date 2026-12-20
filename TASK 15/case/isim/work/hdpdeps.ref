@@ -1,0 +1,40 @@
+V3 21
+FL "F:/RONNIE/TASK 15/case/decoder38out.vhw" 2017/07/24.12:54:30 I.31
+EN work/decoder38out 1500881081    FL "F:/RONNIE/TASK 15/case/decoder38out.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/decoder38out/testbench_arch 1500881082 FL "F:/RONNIE/TASK 15/case/decoder38out.vhw" \
+      EN work/decoder38out 1500881081 CP decoder38 PB ieee/STD_LOGIC_TEXTIO 1147840859
+FL "F:/RONNIE/TASK 15/case/tristateinverter.vhd" 2017/07/24.13:04:00 I.31
+EN work/tristateinverter 1500881701 FL "F:/RONNIE/TASK 15/case/tristateinverter.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/tristateinverter/Behavioral 1500881702 \
+      FL "F:/RONNIE/TASK 15/case/tristateinverter.vhd" EN work/tristateinverter 1500881701
+FL "F:/RONNIE/TASK 15/case/decoder38.vhd" 2017/07/24.12:53:36 I.31
+EN work/decoder38 1500881079       FL "F:/RONNIE/TASK 15/case/decoder38.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/decoder38/Behavioral 1500881080 FL "F:/RONNIE/TASK 15/case/decoder38.vhd" \
+      EN work/decoder38 1500881079
+FL "F:/RONNIE/TASK 15/case/LOGICALOUT.vhw" 2017/07/24.13:16:47 I.31
+EN work/LOGICALOUT 1500882416      FL "F:/RONNIE/TASK 15/case/LOGICALOUT.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/LOGICALOUT/testbench_arch 1500882417 FL "F:/RONNIE/TASK 15/case/LOGICALOUT.vhw" \
+      EN work/LOGICALOUT 1500882416 CP logicaloperations PB ieee/STD_LOGIC_TEXTIO 1147840859
+FL "F:/RONNIE/TASK 15/case/logicaloperations.vhd" 2017/07/24.13:15:38 I.31
+EN work/logicaloperations 1500882414 FL "F:/RONNIE/TASK 15/case/logicaloperations.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/logicaloperations/Behavioral 1500882415 \
+      FL "F:/RONNIE/TASK 15/case/logicaloperations.vhd" EN work/logicaloperations 1500882414
+FL "F:/RONNIE/TASK 15/case/tristateout.vhw" 2017/07/24.13:04:54 I.31
+EN work/tristateout 1500881703     FL "F:/RONNIE/TASK 15/case/tristateout.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/tristateout/testbench_arch 1500881704 FL "F:/RONNIE/TASK 15/case/tristateout.vhw" \
+      EN work/tristateout 1500881703 CP tristateinverter PB ieee/STD_LOGIC_TEXTIO 1147840859

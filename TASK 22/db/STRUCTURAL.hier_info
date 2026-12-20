@@ -1,0 +1,26 @@
+|ha_gt
+a => a~0.IN3
+b => b~0.IN2
+s <= mux_gt:u2.port3
+c <= mux_gt:u3.port3
+
+
+|ha_gt|not_gt:u1
+x => y.DATAIN
+y <= x.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|ha_gt|mux_gt:u2
+i0 => y~0.DATAB
+i1 => y~0.DATAA
+s => y~0.OUTPUTSELECT
+y <= y~0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|ha_gt|mux_gt:u3
+i0 => y~0.DATAB
+i1 => y~0.DATAA
+s => y~0.OUTPUTSELECT
+y <= y~0.DB_MAX_OUTPUT_PORT_TYPE
+
+

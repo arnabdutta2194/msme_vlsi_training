@@ -1,0 +1,36 @@
+DSCH 3.1
+VERSION 7/10/2017 12:30:27 PM
+BB(30,5,55,45)
+SYM  #FAusingHA
+BB(30,5,55,45)
+TITLE 40 -2  #FAusingHA
+MODEL 6000
+PROP                                                                                                                                   
+REC(35,10,15,30,r)
+VIS 5
+PIN(30,15,0.000,0.000)A
+PIN(30,25,0.000,0.000)B
+PIN(30,35,0.000,0.000)C
+PIN(55,15,2.000,1.000)S
+PIN(55,25,2.000,1.000)CA
+LIG(30,15,35,15)
+LIG(30,25,35,25)
+LIG(30,35,35,35)
+LIG(50,15,55,15)
+LIG(50,25,55,25)
+LIG(35,10,35,40)
+LIG(35,10,50,10)
+LIG(50,10,50,40)
+LIG(50,40,35,40)
+VLG module FAusingHA( A,B,C,S,CA);
+VLG input A,B,C;
+VLG output S,CA;
+VLG wire w4,w5,w7,;
+VLG or #(2) or2_1(CA,w7,w4);
+VLG xor #(2) xor2_1_2(w5,A,B);
+VLG and #(1) and2_2_3(w4,B,A);
+VLG xor #(1) xor2_1_4(S,w5,C);
+VLG and #(1) and2_2_5(w7,C,w5);
+VLG endmodule
+FSYM
+FFIG F:\RONNIE\TASK 3\FAusingHA.sym

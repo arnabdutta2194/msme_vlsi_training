@@ -1,0 +1,3 @@
+MODULE op
+SUBMODULE xorusingnand
+INSTANCE UUT

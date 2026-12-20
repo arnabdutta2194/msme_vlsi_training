@@ -1,0 +1,13 @@
+V3 6
+FL "F:/RONNIE/TASK 14/ifthenelsif/fullsub.vhd" 2017/07/24.12:34:58 I.31
+EN work/fullsub 1500879923         FL "F:/RONNIE/TASK 14/ifthenelsif/fullsub.vhd" \
+      PB ieee/std_logic_1164 1147274808 PB ieee/std_logic_arith 1147274810 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147274814
+AR work/fullsub/Behavioral 1500879924 FL "F:/RONNIE/TASK 14/ifthenelsif/fullsub.vhd" \
+      EN work/fullsub 1500879923
+FL "F:/RONNIE/TASK 14/ifthenelsif/bit2comp.vhd" 2017/07/24.12:44:38 I.31
+EN work/bit2comp 1500880479        FL "F:/RONNIE/TASK 14/ifthenelsif/bit2comp.vhd" \
+      PB ieee/std_logic_1164 1147274808 PB ieee/std_logic_arith 1147274810 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147274814
+AR work/bit2comp/Behavioral 1500880480 FL "F:/RONNIE/TASK 14/ifthenelsif/bit2comp.vhd" \
+      EN work/bit2comp 1500880479

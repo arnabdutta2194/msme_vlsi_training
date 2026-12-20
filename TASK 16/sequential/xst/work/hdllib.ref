@@ -1,0 +1,8 @@
+EN dff NULL "F:/RONNIE/TASK 16/sequential/DFF.vhd" sub00/vhpl02 1501123973
+AR dff behavioral "F:/RONNIE/TASK 16/sequential/DFF.vhd" sub00/vhpl03 1501123974
+EN bit3updown NULL "F:/RONNIE/TASK 16/sequential/bit3updown.vhd" sub00/vhpl04 1501124094
+AR decadecounter behavioral "F:/RONNIE/TASK 16/sequential/DecadeCounter.vhd" sub00/vhpl01 1500965686
+EN decade6 NULL "F:/RONNIE/TASK 16/sequential/decade6.vhd" sub00/vhpl06 1500965549
+AR bit3updown behavioral "F:/RONNIE/TASK 16/sequential/bit3updown.vhd" sub00/vhpl05 1501124095
+AR decade6 behavioral "F:/RONNIE/TASK 16/sequential/decade6.vhd" sub00/vhpl07 1500965550
+EN decadecounter NULL "F:/RONNIE/TASK 16/sequential/DecadeCounter.vhd" sub00/vhpl00 1500965685

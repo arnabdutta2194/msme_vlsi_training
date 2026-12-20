@@ -1,0 +1,58 @@
+DSCH 3.1
+VERSION 7/10/2017 1:22:08 PM
+BB(65,5,100,115)
+SYM  #sym12
+BB(65,5,100,115)
+TITLE 75 -2  #74147IC
+MODEL 6000
+PROP                                                                                                                                   
+REC(70,10,25,100,r)
+VIS 5
+PIN(65,105,0.000,0.000)in1
+PIN(65,85,0.000,0.000)in2
+PIN(65,75,0.000,0.000)in3
+PIN(65,65,0.000,0.000)in4
+PIN(65,55,0.000,0.000)in5
+PIN(65,45,0.000,0.000)in6
+PIN(65,35,0.000,0.000)in7
+PIN(65,25,0.000,0.000)in8
+PIN(65,15,0.000,0.000)in9
+PIN(65,95,0.000,0.000)in10
+PIN(100,45,2.000,1.000)out1
+PIN(100,35,2.000,1.000)out2
+PIN(100,25,2.000,1.000)out3
+PIN(100,15,2.000,1.000)out4
+LIG(65,105,70,105)
+LIG(65,85,70,85)
+LIG(65,75,70,75)
+LIG(65,65,70,65)
+LIG(65,55,70,55)
+LIG(65,45,70,45)
+LIG(65,35,70,35)
+LIG(65,25,70,25)
+LIG(65,15,70,15)
+LIG(65,95,70,95)
+LIG(95,45,100,45)
+LIG(95,35,100,35)
+LIG(95,25,100,25)
+LIG(95,15,100,15)
+LIG(70,10,70,110)
+LIG(70,10,95,10)
+LIG(95,10,95,110)
+LIG(95,110,70,110)
+VLG module sym12( in1,in2,in3,in4,in5,in6,in7,in8,
+VLG in9,in10,out1,out2,out3,out4);
+VLG input in1,in2,in3,in4,in5,in6,in7,in8;
+VLG input in9,in10;
+VLG output out1,out2,out3,out4;
+VLG wire w13,w15,w17,;
+VLG or #(2) or2_1(out1,in8,in9);
+VLG or #(3) or3_2(w13,in4,in5,in6);
+VLG or #(2) or2_3(out2,w13,in7);
+VLG or #(3) or3_4(w15,in2,in3,in6);
+VLG or #(2) or2_5(out3,in7,w15);
+VLG or #(3) or3_6(w17,in1,in3,in5);
+VLG or #(3) or3_7(out4,w17,in7,in9);
+VLG endmodule
+FSYM
+FFIG F:\RONNIE\TASK 3\DECIMAL TO BCD ENCODER.sym

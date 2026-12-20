@@ -1,0 +1,1 @@
+xst -ise "F:/RONNIE/TASK 17/structural1/structural1.ise" -intstyle ise -ifn ALU.xst -ofn ALU.syr

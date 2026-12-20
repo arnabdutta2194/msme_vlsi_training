@@ -1,0 +1,7 @@
+vhdl work "mux_gate.vhd"
+vhdl work "hs_gate.vhd"
+vhdl work "ha_gate.vhd"
+vhdl work "comp_gate.vhd"
+vhdl work "and_gate1.vhd"
+vhdl work "ALU.vhd"
+vhdl work "ALUOUT.vhw"

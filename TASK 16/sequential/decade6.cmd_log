@@ -1,0 +1,1 @@
+xst -ise "F:/RONNIE/TASK 16/sequential/sequential.ise" -intstyle ise -ifn decade6.xst -ofn decade6.syr

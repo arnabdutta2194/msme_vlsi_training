@@ -1,0 +1,4 @@
+vhdl work "or_gate.vhd"
+vhdl work "ha_gt.vhd"
+vhdl work "fausingha.vhd"
+vhdl work "out2.vhw"

@@ -1,0 +1,12 @@
+AR decoder38out testbench_arch "F:/RONNIE/TASK 15/case/decoder38out.vhw" sub00/vhpl03 1500881082
+AR tristateout testbench_arch "F:/RONNIE/TASK 15/case/tristateout.vhw" sub00/vhpl07 1500881704
+AR decoder38 behavioral "F:/RONNIE/TASK 15/case/decoder38.vhd" sub00/vhpl01 1500881080
+AR logicaloperations behavioral "F:/RONNIE/TASK 15/case/logicaloperations.vhd" sub00/vhpl09 1500882415
+EN decoder38 NULL "F:/RONNIE/TASK 15/case/decoder38.vhd" sub00/vhpl00 1500881079
+EN logicaloperations NULL "F:/RONNIE/TASK 15/case/logicaloperations.vhd" sub00/vhpl08 1500882414
+EN tristateout NULL "F:/RONNIE/TASK 15/case/tristateout.vhw" sub00/vhpl06 1500881703
+EN tristateinverter NULL "F:/RONNIE/TASK 15/case/tristateinverter.vhd" sub00/vhpl04 1500881701
+AR logicalout testbench_arch "F:/RONNIE/TASK 15/case/LOGICALOUT.vhw" sub00/vhpl11 1500882417
+AR tristateinverter behavioral "F:/RONNIE/TASK 15/case/tristateinverter.vhd" sub00/vhpl05 1500881702
+EN logicalout NULL "F:/RONNIE/TASK 15/case/LOGICALOUT.vhw" sub00/vhpl10 1500882416
+EN decoder38out NULL "F:/RONNIE/TASK 15/case/decoder38out.vhw" sub00/vhpl02 1500881081

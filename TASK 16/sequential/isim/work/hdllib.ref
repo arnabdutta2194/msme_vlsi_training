@@ -1,0 +1,16 @@
+EN dff NULL "F:/RONNIE/TASK 16/sequential/DFF.vhd" sub00/vhpl04 1500964398
+AR dff behavioral "F:/RONNIE/TASK 16/sequential/DFF.vhd" sub00/vhpl05 1500964399
+EN bit3updown NULL "F:/RONNIE/TASK 16/sequential/bit3updown.vhd" sub00/vhpl08 1501124095
+EN updownout NULL "F:/RONNIE/TASK 16/sequential/updownout.vhw" sub00/vhpl10 1501124097
+AR decadecounter behavioral "F:/RONNIE/TASK 16/sequential/DecadeCounter.vhd" sub00/vhpl01 1500963790
+AR decadecounterout testbench_arch "F:/RONNIE/TASK 16/sequential/Decadecounterout.vhw" sub00/vhpl03 1500965686
+EN decade6 NULL "F:/RONNIE/TASK 16/sequential/decade6.vhd" sub00/vhpl12 1500965528
+AR decade6out testbench_arch "F:/RONNIE/TASK 16/sequential/Decade6out.vhw" sub00/vhpl15 1500965531
+AR bit3updown behavioral "F:/RONNIE/TASK 16/sequential/bit3updown.vhd" sub00/vhpl09 1501124096
+EN dffout NULL "F:/RONNIE/TASK 16/sequential/dffout.vhw" sub00/vhpl06 1501123779
+EN decadecounterout NULL "F:/RONNIE/TASK 16/sequential/Decadecounterout.vhw" sub00/vhpl02 1500965685
+EN decade6out NULL "F:/RONNIE/TASK 16/sequential/Decade6out.vhw" sub00/vhpl14 1500965530
+AR decade6 behavioral "F:/RONNIE/TASK 16/sequential/decade6.vhd" sub00/vhpl13 1500965529
+EN decadecounter NULL "F:/RONNIE/TASK 16/sequential/DecadeCounter.vhd" sub00/vhpl00 1500963789
+AR updownout testbench_arch "F:/RONNIE/TASK 16/sequential/updownout.vhw" sub00/vhpl11 1501124098
+AR dffout testbench_arch "F:/RONNIE/TASK 16/sequential/dffout.vhw" sub00/vhpl07 1501123780

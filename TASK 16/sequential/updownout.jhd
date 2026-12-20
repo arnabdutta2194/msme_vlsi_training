@@ -1,0 +1,3 @@
+MODULE updownout
+SUBMODULE bit3updown
+INSTANCE UUT

@@ -1,0 +1,12 @@
+|bitcomp
+a => g~0.IN1
+a => e~0.IN1
+a => l~0.IN1
+b => l~0.IN0
+b => e~0.IN0
+b => g~0.IN0
+g <= g~0.DB_MAX_OUTPUT_PORT_TYPE
+l <= l~0.DB_MAX_OUTPUT_PORT_TYPE
+e <= e~0.DB_MAX_OUTPUT_PORT_TYPE
+
+

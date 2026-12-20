@@ -1,0 +1,15 @@
+Analysis & Synthesis Status : Successful - Fri Jul 28 12:25:42 2017
+Quartus II Version : 7.1 Build 156 04/30/2007 SJ Web Edition
+Revision Name : case
+Top-level Entity Name : segment7_gt
+Family : Stratix II
+Logic utilization : N/A
+    Combinational ALUTs : 15
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 11
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 9-bit elements : 0
+Total PLLs : 0
+Total DLLs : 0

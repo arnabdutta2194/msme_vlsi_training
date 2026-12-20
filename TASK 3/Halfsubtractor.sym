@@ -1,0 +1,28 @@
+USER SYMBOL by DSCH 3.1
+DATE 7/10/2017 12:20:28 PM
+SYM  #Halfsubtractor
+BB(0,0,25,30)
+TITLE 10 -7  #Halfsubtractor
+MODEL 6000
+REC(5,5,15,20)
+PIN(0,10,0.00,0.00)A
+PIN(0,20,0.00,0.00)B
+PIN(25,20,2.00,1.00)BO
+PIN(25,10,2.00,1.00)D
+LIG(0,10,5,10)
+LIG(0,20,5,20)
+LIG(20,20,25,20)
+LIG(20,10,25,10)
+LIG(5,5,5,25)
+LIG(5,5,20,5)
+LIG(20,5,20,25)
+LIG(20,25,5,25)
+VLG module Halfsubtractor( A,B,BO,D);
+VLG  input A,B;
+VLG  output BO,D;
+VLG  wire w5,;
+VLG  xor #(2) xor2_1(D,A,B);
+VLG  not #(1) inv_2(w5,A);
+VLG  and #(2) and2_3(BO,w5,B);
+VLG endmodule
+FSYM

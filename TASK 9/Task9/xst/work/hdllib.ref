@@ -1,0 +1,12 @@
+AR bit1comp dataflow "F:/RONNIE/TASK 9/Task9/BIT1COMP.vhd" sub00/vhpl09 1500532558
+EN ex3tbin NULL "F:/RONNIE/TASK 9/Task9/EX3TBIN.vhd" sub00/vhpl06 1500532676
+AR kmap dataflow "F:/RONNIE/TASK 9/Task9/KMAP.vhd" sub00/vhpl11 1500532272
+EN mux4 NULL "F:/RONNIE/TASK 9/Task9/MUX4.vhd" sub00/vhpl00 1500448191
+EN bit1comp NULL "F:/RONNIE/TASK 9/Task9/BIT1COMP.vhd" sub00/vhpl08 1500532557
+EN demux8 NULL "F:/RONNIE/TASK 9/Task9/DEMUX8.vhd" sub00/vhpl02 1500449025
+EN bcd7seg NULL "F:/RONNIE/TASK 9/Task9/bcd7seg.vhd" sub00/vhpl04 1500449974
+AR bcd7seg dataflow "F:/RONNIE/TASK 9/Task9/bcd7seg.vhd" sub00/vhpl05 1500449975
+AR mux4 dataflow "F:/RONNIE/TASK 9/Task9/MUX4.vhd" sub00/vhpl01 1500448192
+EN kmap NULL "F:/RONNIE/TASK 9/Task9/KMAP.vhd" sub00/vhpl10 1500532271
+AR demux8 dataflow "F:/RONNIE/TASK 9/Task9/DEMUX8.vhd" sub00/vhpl03 1500449026
+AR ex3tbin dataflow "F:/RONNIE/TASK 9/Task9/EX3TBIN.vhd" sub00/vhpl07 1500532677

@@ -1,0 +1,53 @@
+V3 28
+FL "F:/RONNIE/TASK 16/sequential/Decadecounterout.vhw" 2017/07/25.12:24:45 I.31
+EN work/Decadecounterout 1500965685 FL "F:/RONNIE/TASK 16/sequential/Decadecounterout.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/Decadecounterout/testbench_arch 1500965686 \
+      FL "F:/RONNIE/TASK 16/sequential/Decadecounterout.vhw" \
+      EN work/Decadecounterout 1500965685 CP DecadeCounter
+FL "F:/RONNIE/TASK 16/sequential/DFF.vhd" 2017/07/25.12:02:23 I.31
+EN work/DFF 1500964398             FL "F:/RONNIE/TASK 16/sequential/DFF.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/DFF/Behavioral 1500964399  FL "F:/RONNIE/TASK 16/sequential/DFF.vhd" EN work/DFF 1500964398
+FL "F:/RONNIE/TASK 16/sequential/decade6.vhd" 2017/07/25.12:20:44 I.31
+EN work/decade6 1500965528         FL "F:/RONNIE/TASK 16/sequential/decade6.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/decade6/Behavioral 1500965529 FL "F:/RONNIE/TASK 16/sequential/decade6.vhd" \
+      EN work/decade6 1500965528
+FL "F:/RONNIE/TASK 16/sequential/DecadeCounter.vhd" 2017/07/25.11:51:38 I.31
+EN work/DecadeCounter 1500963789   FL "F:/RONNIE/TASK 16/sequential/DecadeCounter.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/DecadeCounter/Behavioral 1500963790 \
+      FL "F:/RONNIE/TASK 16/sequential/DecadeCounter.vhd" EN work/DecadeCounter 1500963789
+FL "F:/RONNIE/TASK 16/sequential/dffout.vhw" 2017/07/27.08:19:39 I.31
+EN work/dffout 1501123779          FL "F:/RONNIE/TASK 16/sequential/dffout.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/dffout/testbench_arch 1501123780 FL "F:/RONNIE/TASK 16/sequential/dffout.vhw" \
+      EN work/dffout 1501123779 CP DFF     PB ieee/STD_LOGIC_TEXTIO 1147840859
+FL "F:/RONNIE/TASK 16/sequential/Decade6out.vhw" 2017/07/25.12:21:56 I.31
+EN work/Decade6out 1500965530      FL "F:/RONNIE/TASK 16/sequential/Decade6out.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/Decade6out/testbench_arch 1500965531 FL "F:/RONNIE/TASK 16/sequential/Decade6out.vhw" \
+      EN work/Decade6out 1500965530 CP decade6
+FL "F:/RONNIE/TASK 16/sequential/bit3updown.vhd" 2017/07/25.12:30:12 I.31
+EN work/bit3updown 1501124095      FL "F:/RONNIE/TASK 16/sequential/bit3updown.vhd" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857
+AR work/bit3updown/Behavioral 1501124096 FL "F:/RONNIE/TASK 16/sequential/bit3updown.vhd" \
+      EN work/bit3updown 1501124095
+FL "F:/RONNIE/TASK 16/sequential/updownout.vhw" 2017/07/27.08:24:54 I.31
+EN work/updownout 1501124097       FL "F:/RONNIE/TASK 16/sequential/updownout.vhw" \
+      PB ieee/std_logic_1164 1147840849 PB ieee/std_logic_arith 1147840851 \
+      PB ieee/STD_LOGIC_UNSIGNED 1147840857 PB ieee/STD_LOGIC_TEXTIO 1147840859 \
+      PB std/textio 1147840824
+AR work/updownout/testbench_arch 1501124098 FL "F:/RONNIE/TASK 16/sequential/updownout.vhw" \
+      EN work/updownout 1501124097 CP bit3updown

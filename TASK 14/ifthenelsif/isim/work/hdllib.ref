@@ -1,0 +1,8 @@
+EN bit2compout NULL "F:/RONNIE/TASK 14/ifthenelsif/bit2compout.vhw" sub00/vhpl06 1500880546
+AR bit2comp behavioral "F:/RONNIE/TASK 14/ifthenelsif/bit2comp.vhd" sub00/vhpl05 1500880545
+EN fullsub NULL "F:/RONNIE/TASK 14/ifthenelsif/fullsub.vhd" sub00/vhpl00 1500879958
+EN bit2comp NULL "F:/RONNIE/TASK 14/ifthenelsif/bit2comp.vhd" sub00/vhpl04 1500880544
+AR fullsubout testbench_arch "F:/RONNIE/TASK 14/ifthenelsif/fullsubout.vhw" sub00/vhpl03 1500879961
+EN fullsubout NULL "F:/RONNIE/TASK 14/ifthenelsif/fullsubout.vhw" sub00/vhpl02 1500879960
+AR fullsub behavioral "F:/RONNIE/TASK 14/ifthenelsif/fullsub.vhd" sub00/vhpl01 1500879959
+AR bit2compout testbench_arch "F:/RONNIE/TASK 14/ifthenelsif/bit2compout.vhw" sub00/vhpl07 1500880547

@@ -1,0 +1,3 @@
+MODULE decoder38out
+SUBMODULE decoder38
+INSTANCE UUT

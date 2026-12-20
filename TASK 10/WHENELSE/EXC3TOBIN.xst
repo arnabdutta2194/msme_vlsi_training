@@ -1,0 +1,4 @@
+set -tmpdir "./xst/projnav.tmp"
+elaborate
+-ifn EXC3TOBIN.prj
+-ifmt mixed

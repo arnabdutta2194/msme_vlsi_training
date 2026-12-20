@@ -1,0 +1,3 @@
+MODULE bit2compout
+SUBMODULE bit2comp
+INSTANCE UUT

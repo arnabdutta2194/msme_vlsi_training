@@ -1,0 +1,3 @@
+MODULE bcd7segout
+SUBMODULE bcd7seg
+INSTANCE UUT

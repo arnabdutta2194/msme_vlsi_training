@@ -1,0 +1,9 @@
+module not_gt (x,y);
+input x;
+output y;
+reg y;
+always @(i)
+begin
+y<= !x;
+end
+endmodule

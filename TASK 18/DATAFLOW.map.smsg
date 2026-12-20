@@ -1,0 +1,2 @@
+Warning (10236): Verilog HDL Implicit Net warning at hs.v(4): created implicit net for "s"
+Warning (10236): Verilog HDL Implicit Net warning at hs.v(5): created implicit net for "c"

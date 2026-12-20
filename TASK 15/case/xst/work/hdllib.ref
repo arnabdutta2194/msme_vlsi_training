@@ -1,0 +1,6 @@
+AR decoder38 behavioral "F:/RONNIE/TASK 15/case/decoder38.vhd" sub00/vhpl01 1500881040
+AR logicaloperations behavioral "F:/RONNIE/TASK 15/case/logicaloperations.vhd" sub00/vhpl05 1500882358
+EN decoder38 NULL "F:/RONNIE/TASK 15/case/decoder38.vhd" sub00/vhpl00 1500881039
+EN logicaloperations NULL "F:/RONNIE/TASK 15/case/logicaloperations.vhd" sub00/vhpl04 1500882357
+EN tristateinverter NULL "F:/RONNIE/TASK 15/case/tristateinverter.vhd" sub00/vhpl02 1500881680
+AR tristateinverter behavioral "F:/RONNIE/TASK 15/case/tristateinverter.vhd" sub00/vhpl03 1500881681

@@ -1,0 +1,3 @@
+MODULE Decadecounterout
+SUBMODULE DecadeCounter
+INSTANCE UUT
